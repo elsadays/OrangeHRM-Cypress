@@ -1,0 +1,36 @@
+{
+  "validUser": {
+    "username": "Admin",
+    "password": "admin123"
+  },
+
+  "invalidUsername": {
+    "username": "admin",
+    "password": "admin123"
+  },
+
+  "invalidPassword": {
+    "username": "Admin",
+    "password": "wrongpassword"
+  },
+
+  "invalidCredential": {
+    "username": "wrong",
+    "password": "wrong"
+  },
+
+  "uppercaseUsername": {
+    "username": "ADMIN",
+    "password": "admin123"
+  },
+
+  "uppercasePassword": {
+    "username": "Admin",
+    "password": "ADMIN123"
+  },
+
+  "spaceUsername": {
+    "username": " Admin ",
+    "password": "admin123"
+  }
+}
